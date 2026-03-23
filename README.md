@@ -1,6 +1,6 @@
 # 🎬 YouTube Clone
 
-This is a basic **YouTube homepage clone** built using **HTML and CSS**, inspired by the design of the official YouTube site. I created this project as part of my web development learning journey by following the [SuperSimpleDev](https://www.youtube.com/c/SuperSimpleDev) YouTube tutorial.
+This is a basic **YouTube homepage clone** built using **HTML and CSS**, inspired by the design of the official YouTube site. I created this project as part of my web development learning journey by following the [Apna_collage](https://www.youtube.com/@ApnaCollegeOfficial)) YouTube tutorial.
 
 ## 📚 What I Learned
 
@@ -45,7 +45,7 @@ youtube-clone/
 
 ## 🙏 Credits
 
-- [SuperSimpleDev YouTube Channel](https://www.youtube.com/@ApnaCollegeOfficial)(https://www.youtube.com/c/SuperSimpleDev) — tutorial inspiration
+- [SuperSimpleDev YouTube Channel](https://www.youtube.com/@ApnaCollegeOfficial)— tutorial inspiration
 - Icons, logos, and images used here are for educational purposes only.
 
 ---

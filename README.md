@@ -45,7 +45,7 @@ youtube-clone/
 
 ## 🙏 Credits
 
-- [SuperSimpleDev YouTube Channel](https://www.youtube.com/c/SuperSimpleDev) — tutorial inspiration
+- [SuperSimpleDev YouTube Channel](https://www.youtube.com/@ApnaCollegeOfficial)(https://www.youtube.com/c/SuperSimpleDev) — tutorial inspiration
 - Icons, logos, and images used here are for educational purposes only.
 
 ---
